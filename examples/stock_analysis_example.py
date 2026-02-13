@@ -44,7 +44,7 @@ def main():
     my_portfolio = portfolio.Portfolio("My Investment Portfolio")
     
     # Add cash
-    my_portfolio.add_cash(10000.00)
+    my_portfolio.add_cash(20000.00)
     print(f"\nInitial cash: ${my_portfolio.cash_balance:,.2f}")
     
     # Buy stocks
