@@ -1,0 +1,35 @@
+================================================================================
+          数据库表结构检查
+================================================================================
+数据库中的表 (13 个):
+  - voucher_main
+  - voucher_detail
+  - sqlite_sequence
+  - base_subject
+  - users
+  - print_templates
+  - ocr_settings
+  - voucher_number_rules
+  - voucher_attachment
+  - subjects
+  - base_common_summary
+  - ocr_config
+  - invoice
+
+表: voucher_main
+  列结构 (13 列):
+     0. voucher_no           INTEGER                    PRIMARY KEY     默认值: None
+     1. voucher_date         TEXT                                       默认值: None
+     2. maker                TEXT                                       默认值: None
+     3. status               INTEGER                                    默认值: 0
+     4. attachment_count     INTEGER                                    默认值: 0
+     5. audit_status         INTEGER                                    默认值: 0
+     6. auditor              TEXT                                       默认值: None
+     7. audit_time           TEXT                                       默认值: None
+     8. audit_comment        TEXT                                       默认值: None
+     9. is_canceled          INTEGER                                    默认值: 0
+    10. cancel_operator      TEXT                                       默认值: None
+    11. cancel_time          TEXT                                       默认值: None
+    12. summary              TEXT                                       默认值: None
+  索引 (2 个):
+❌ 检查过程中发生错误: too many values to unpack (expected 3)
